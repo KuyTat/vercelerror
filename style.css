@@ -22,19 +22,24 @@ ul {
 .navigation {
   width: 100%;
   height: auto;
-  background-color: blue;
+  background-color: whitesmoke;
   box-shadow: 0 0 1px gray;
 }
-.menu {
+.container-width {
   width: 88%;
   height: 100%;
-  background-color: beige;
   margin: auto;
+}
+.menu {
+  /* width: 88%;
+  height: 100%; */
+  /* background-color: beige; */
+  /* margin: auto; */
   display: flex;
 }
 .menu-left {
   width: 38%;
-  background-color: aqua;
+  /* background-color: aqua; */
   font-weight: bold;
   text-transform: uppercase;
 }
@@ -45,12 +50,13 @@ ul {
 }
 .menu-left li {
   padding: 10px 20px;
-  background-color: beige;
+  /* background-color: beige; */
   font-size: 2rem;
+  transition: all 0.5s;
 }
 .menu-middle {
   width: 24%;
-  background-color: aquamarine;
+  /* background-color: aquamarine; */
   display: flex;
   justify-content: center;
   align-items: center;
@@ -60,6 +66,70 @@ ul {
 }
 .menu-right {
   width: 48%;
-  background-color: azure;
+  /* background-color: rgb(193, 194, 194); */
+}
+.menu-right ul {
   display: flex;
+  /* gap: 1rem; */
+  align-items: center;
+  height: 100%;
+  justify-content: space-between;
+}
+.search {
+  width: 20rem;
+  height: 100%;
+  /* background-color: aquamarine; */
+  padding: 0.8rem 0;
+}
+.search div {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  border: solid black 1px;
+  border-radius: 5px;
+}
+.search div span {
+  width: 15%;
+  /* display: flex; */
+  flex-direction: row;
+  align-items: center;
+  padding: 0 0.7rem;
+}
+.search div input {
+  /* width: 80%; */
+  border: none;
+  background-color: transparent;
+}
+.search div input:focus {
+  outline: none;
+}
+.menu-left li:hover {
+  /* background-color: red; */
+  cursor: pointer;
+  background-color: rgb(231, 230, 230);
+  transition: all 0.5s;
+}
+.menu-right li i {
+  font-size: 50px;
+}
+.menu-right li i:first-child {
+  font-size: 1.4rem;
+}
+.menu-right li {
+  /* font-size: 5rem; */
+  padding: 1rem;
+}
+.menu-right button {
+  border: none;
+}
+.menu-right li:not(:first-child) {
+  /* background-color: red; */
+}
+.slide {
+  background-color: red;
+  height: 600px;
+}
+.slide img {
+  width: 100%;
+  height: 100%;
 }

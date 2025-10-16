@@ -8,10 +8,48 @@
     <script
       src="https://kit.fontawesome.com/9152de16db.js"
       crossorigin="anonymous"></script>
+    <style>
+ swiper-container {
+        width: 100%;
+        height: 100%;
+      }
+
+      swiper-slide {
+        text-align: center;
+        font-size: 18px;
+        background: #444;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+      }
+
+      swiper-slide img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .btn-button{
+  position: absolute;
+  bottom: 50px;
+  display: flex;
+  gap: 20px;
+}
+      .btn-button button{
+  padding: 10px 40px;
+  font-size: 20px;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  border-radius: 5px;
+  transition: all 0.15s ease-in-out;
+      }
+    </style>
   </head>
   <body>
     <nav class="navigation">
-      <div class="menu">
+      <div class="menu container-width">
         <div class="menu-left">
           <ul>
             <li>WOMEN</li>
@@ -26,15 +64,20 @@
             alt="" />
         </div>
         <div class="menu-right">
-          <!-- <ul>
-            <li>search</li>
+          <ul>
+            <li class="search">
+              <div>
+                <span><i class="fa-solid fa-magnifying-glass"></i></span>
+                <input type="text" placeholder="Search..." />
+              </div>
+            </li>
             <li><i class="fa-regular fa-bell"></i></li>
             <li><i class="fa-regular fa-heart"></i></li>
             <li>
               <svg
                 xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
+                width="20"
+                height="20"
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
@@ -47,10 +90,45 @@
                 <path d="M8 11V6a4 4 0 0 1 8 0v5" />
               </svg>
             </li>
-            <li></li>
-            <li></li>
-          </ul> -->
+            <li><button>login</button></li>
+            <li><button>Register</button></li>
+          </ul>
         </div>
+      </div>
+      <div class="slide container-width">
+        <swiper-container
+          class="mySwiper"
+          space-between="30"
+          centered-slides="true"
+
+          <swiper-slide>
+            <img
+              src="https://zandokh.com/image/catalog/banner/2025/ZANDO/September/50OFF_Main%20(2160x1066).jpg"
+              alt="" />
+            <div class="btn-button">
+              <button>a</button>
+              <button>b</button>
+            </div>
+          </swiper-slide>
+          <swiper-slide
+            ><img
+              src="https://zandokh.com/image/catalog/banner/2025/ZANDO/October/70OFFPB_Main%20(2160x1066).jpg"
+              alt=""
+          /></swiper-slide>
+          <swiper-slide
+            ><img
+              src="https://zandokh.com/image/catalog/banner/2025/ZANDO/October/Zando%20app%20banner.jpg"
+              alt=""
+          /></swiper-slide>
+          <!-- <swiper-slide>Slide 4</swiper-slide>
+          <swiper-slide>Slide 5</swiper-slide>
+          <swiper-slide>Slide 6</swiper-slide>
+          <swiper-slide>Slide 7</swiper-slide>
+          <swiper-slide>Slide 8</swiper-slide>
+          <swiper-slide>Slide 9</swiper-slide> -->
+        </swiper-container>
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
       </div>
     </nav>
   </body>
